@@ -991,44 +991,6 @@ module.exports = {
 			category: 'Timer 1 Operations',
 			name: '',
 			style: {
-				text: 'TMR 1 add 1',
-				size: '18',
-				color: colorWhite,
-				bgcolor: combineRgb(50, 0, 50),
-			},
-			steps: [
-				{
-					down: [
-						{
-							actionId: 'trigger_oprations',
-							options: {
-								timer: '1',
-								path: 'addone',
-							},
-						},
-					],
-					up: []
-				},
-			],
-			feedbacks: [
-				{
-					feedbackId: '',
-					options: {
-						option: 1,
-					},
-					style: {
-					},
-				},
-			],
-		})
-		//
-		//
-		//
-		presets.push({
-			type: 'button',
-			category: 'Timer 1 Operations',
-			name: '',
-			style: {
 				text: 'TMR 1 add h',
 				size: '18',
 				color: colorWhite,
@@ -2041,44 +2003,6 @@ module.exports = {
 							options: {
 								timer: '2',
 								path: 'addthirty',
-							},
-						},
-					],
-					up: []
-				},
-			],
-			feedbacks: [
-				{
-					feedbackId: '',
-					options: {
-						option: 1,
-					},
-					style: {
-					},
-				},
-			],
-		})
-		//
-		//
-		//
-		presets.push({
-			type: 'button',
-			category: 'Timer 2 Operations',
-			name: '',
-			style: {
-				text: 'TMR 2 add 1',
-				size: '18',
-				color: colorWhite,
-				bgcolor: combineRgb(50,  50 , 0),
-			},
-			steps: [
-				{
-					down: [
-						{
-							actionId: 'trigger_oprations',
-							options: {
-								timer: '2',
-								path: 'addone',
 							},
 						},
 					],
